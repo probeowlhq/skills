@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "probeowl-uptime": {
+      "type": "http",
+      "url": "https://mcp.probeowl.com/v1"
+    }
+  }
+}

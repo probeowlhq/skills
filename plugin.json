@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "probeowl-uptime",
+  "version": "1.0.0",
+  "description": "Your coding agent sets up uptime monitoring for your websites, APIs and cron jobs, says what is down, and checks your pages after a deploy.",
+  "author": {
+    "name": "ProbeOwl",
+    "url": "https://probeowl.com"
+  },
+  "homepage": "https://probeowl.com/mcp/?ref=agent-plugin",
+  "repository": "https://github.com/probeowlhq/skills",
+  "license": "MIT",
+  "keywords": [
+    "uptime",
+    "monitoring",
+    "status-page",
+    "cron",
+    "heartbeat",
+    "ssl",
+    "mcp"
+  ]
+}

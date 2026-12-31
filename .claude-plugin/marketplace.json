@@ -1,0 +1,15 @@
+{
+  "name": "probeowl-uptime",
+  "description": "ProbeOwl for coding agents.",
+  "owner": {
+    "name": "ProbeOwl",
+    "url": "https://probeowl.com"
+  },
+  "plugins": [
+    {
+      "name": "probeowl-uptime",
+      "source": "./",
+      "description": "Your coding agent sets up uptime monitoring for your websites, APIs and cron jobs, says what is down, and checks your pages after a deploy."
+    }
+  ]
+}
