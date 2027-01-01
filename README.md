@@ -27,7 +27,7 @@ In Claude Code:
 
 Then type `/mcp`, choose `probeowl-uptime` and sign in. It opens your browser: there is no key to copy.
 
-In Cursor, Codex and other agents, this brings the skills:
+In Grok Build (Cursor), Codex and other agents, this brings the skills:
 
 ```sh
 npx skills add probeowlhq/skills
