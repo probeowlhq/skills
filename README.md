@@ -1,6 +1,6 @@
 # ProbeOwl for coding agents
 
-Uptime monitoring and status pages for websites, APIs, cron jobs, SSL certificates, ports and DNS.
+Uptime monitoring, deploy checks and status pages for websites, APIs, cron jobs, SSL certificates, ports and DNS.
 
 With this, your coding agent sets the monitoring up from your project, says what is down and what to look at first, and tells you what a deploy broke. It is the address of ProbeOwl's hosted MCP server and these skills:
 
@@ -36,6 +36,8 @@ npx skills add probeowlhq/skills
 The tools they use come from the MCP server `https://mcp.probeowl.com/v1`. Add that address in your agent's settings and sign in. How it goes in each one: https://probeowl.com/docs/mcp/?ref=github
 
 You need a ProbeOwl account. It is free and asks for no card: https://probeowl.com/?ref=github
+
+None yet? Your agent sets one up with you: https://probeowl.com/agent-setup.md?ref=github
 
 ## What it sends
 

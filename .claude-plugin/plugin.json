@@ -1,6 +1,6 @@
 {
   "name": "probeowl-uptime",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your coding agent sets up uptime monitoring for your websites, APIs and cron jobs, says what is down, and checks your pages after a deploy.",
   "author": {
     "name": "ProbeOwl",

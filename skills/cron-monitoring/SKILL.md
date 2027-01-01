@@ -29,4 +29,6 @@ The steps above use the tools of ProbeOwl's hosted MCP server; `me` is one of th
 - Claude Code without the plugin: `claude mcp add --transport http --scope user probeowl-uptime https://mcp.probeowl.com/v1`, then `claude mcp login probeowl-uptime`. The tools are there in the next session.
 - Any other program: the user adds `https://mcp.probeowl.com/v1` (Streamable HTTP) to its MCP servers. This page shows them how: https://probeowl.com/docs/mcp/?ref=skill
 
-Without them you can neither see nor change anything in ProbeOwl: say so, and don't guess. An account is free and asks for no card.
+No account yet? The page where they sign in makes one too: free, no card.
+
+Without the tools you can neither see nor change anything in ProbeOwl: say so, and don't guess.
